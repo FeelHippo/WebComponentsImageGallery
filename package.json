@@ -4,7 +4,7 @@
   "description": "prrractice makes purrrfect",
   "main": "app/render.js",
   "dependencies": {
-    "axios": "^1.13.1",
+    "axios": "^1.13.5",
     "linters": "^0.0.5",
     "prettier": "^3.6.2"
   },
